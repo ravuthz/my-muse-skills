@@ -1,0 +1,132 @@
+{
+ "animals": [
+  1,
+  5,
+  21,
+  41,
+  43,
+  45,
+  71,
+  74,
+  76,
+  90
+ ],
+ "answer": {
+  "color": "#FFFFFF",
+  "fonts": {
+   "chinese": {
+    "family": "Noto Sans CJK Bold",
+    "file": "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+    "size": 50
+   },
+   "khmer": {
+    "family": "Noto Sans Khmer Bold",
+    "file": "/usr/share/fonts/truetype/noto/NotoSansKhmer-Bold.ttf",
+    "size": 56
+   },
+   "latin": {
+    "family": "DejaVu Sans Bold",
+    "file": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "size": 72
+   }
+  },
+  "highlight_color": "#FFC125",
+  "preview_seconds": 2,
+  "speaking_effect": "highlight_pulse",
+  "layout": "one_line"
+ },
+ "background": {
+  "style": "cute_pastel",
+  "palette": [
+   "#8BD3FF",
+   "#DDF6EA",
+   "#FFF4C8"
+  ],
+  "elements": [
+   "clouds",
+   "sparkles",
+   "paws",
+   "bubbles"
+  ]
+ },
+ "question_animation": {
+  "style": "pop_wiggle",
+  "pop_in_seconds": 0.35,
+  "float_px": 10,
+  "tilt_deg": 2.0,
+  "show_question_badge": true
+ },
+ "every_scene": {
+  "color": "#FFFFFF",
+  "font_file": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+  "font_name": "Noto Sans Bold",
+  "font_size": 52,
+  "level": "top-left",
+  "number": "top-right",
+  "number_color": "#FFC125",
+  "title": "Can you guest this animal?"
+ },
+ "guess_seconds": 3,
+ "hook_seconds": 4,
+ "levels": [
+  "EASY",
+  "EASY",
+  "EASY",
+  "MEDIUM",
+  "MEDIUM",
+  "MEDIUM",
+  "HARD",
+  "HARD",
+  "IMPOSSIBLE",
+  "IMPOSSIBLE"
+ ],
+ "narration": {
+  "dirs": {
+   "chinese": "narration/zh",
+   "english": "narration/en",
+   "khmer": "narration/kh"
+  },
+  "order": [
+   "english",
+   "khmer",
+   "chinese"
+  ],
+  "voices": {
+   "chinese": "my-voice english.mp3",
+   "english": "my-voice english.mp3",
+   "khmer": "my-voice khmer.mp3"
+  },
+  "fallback_voices": {
+   "chinese": "edge-tts zh-CN-XiaoxiaoNeural",
+   "english": "edge-tts en-US-AvaMultilingualNeural",
+   "khmer": "edge-tts km-KH-SreymomNeural"
+  },
+  "tempo": 0.95
+ },
+ "number": 10,
+ "title": {
+  "color": "#FFFFFF",
+  "font_file": "/usr/share/fonts/opentype/inter/Inter-Black.otf",
+  "font_name": "Inter Black",
+  "font_size": 112,
+  "text": "Guess {number} animals in 3 seconds"
+ },
+ "welcome": {
+  "color": "#FFC125",
+  "font_file": "/usr/share/fonts/opentype/inter/Inter-Black.otf",
+  "font_name": "Inter Black",
+  "font_size": 96,
+  "images": [
+   74,
+   43,
+   5
+  ],
+  "text": "Welcom back to MY QUIZ"
+ },
+ "audio": {
+  "background_music": 0.12,
+  "narration": 1.0,
+  "sound_effect": 0.4,
+  "duck_during_speech": 0.22
+ }
+}

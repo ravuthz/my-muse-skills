@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "slug": "lion",
+    "english": "Lion",
+    "khmer": "តោ",
+    "chinese": "狮子",
+    "file": "001_lion.jpg"
+  },
+  {
+    "id": 2,
+    "slug": "tiger",
+    "english": "Tiger",
+    "khmer": "ខ្លា",
+    "chinese": "老虎",
+    "file": "002_tiger.jpg"
+  },
+  {
+    "id": 3,
+    "slug": "leopard",
+    "english": "Leopard",
+    "khmer": "ខ្លារខិន",
+    "chinese": "豹",
+    "file": "003_leopard.jpg"
+  },
+  {
+    "id": 4,
+    "slug": "cheetah",
+    "english": "Cheetah",
+    "khmer": "ឆីតា",
+    "chinese": "猎豹",
+    "file": "004_cheetah.jpg"
+  },
+  {
+    "id": 5,
+    "slug": "elephant",
+    "english": "Elephant",
+    "khmer": "ដំរី",
+    "chinese": "大象",
+    "file": "005_elephant.jpg"
+  },
+  {
+    "id": 6,
+    "slug": "rhinoceros",
+    "english": "Rhinoceros",
+    "khmer": "រមាស",
+    "chinese": "犀牛",
+    "file": "006_rhinoceros.jpg"
+  },
+  {
+    "id": 7,
+    "slug": "hippopotamus",
+    "english": "Hippopotamus",
+    "khmer": "ដំរីទឹក",
+    "chinese": "河马",
+    "file": "007_hippopotamus.jpg"
+  },
+  {
+    "id": 8,
+    "slug": "giraffe",
+    "english": "Giraffe",
+    "khmer": "ហ្សីរ៉ាហ្វ",
+    "chinese": "长颈鹿",
+    "file": "008_giraffe.jpg"
+  },
+  {
+    "id": 9,
+    "slug": "zebra",
+    "english": "Zebra",
+    "khmer": "សេះបង្កង់",
+    "chinese": "斑马",
+    "file": "009_zebra.jpg"
+  },
+  {
+    "id": 10,
+    "slug": "horse",
+    "english": "Horse",
+    "khmer": "សេះ",
+    "chinese": "马",
+    "file": "010_horse.jpg"
+  },
+  {
+    "id": 11,
+    "slug": "cow",
+    "english": "Cow",
+    "khmer": "គោ",
+    "chinese": "牛",
+    "file": "011_cow.jpg"
+  },
+  {
+    "id": 12,
+    "slug": "buffalo",
+    "english": "Buffalo",
+    "khmer": "ក្របី",
+    "chinese": "水牛",
+    "file": "012_buffalo.jpg"
+  },
+  {
+    "id": 13,
+    "slug": "goat",
+    "english": "Goat",
+    "khmer": "ពពែ",
+    "chinese": "山羊",
+    "file": "013_goat.jpg"
+  },
+  {
+    "id": 14,
+    "slug": "sheep",
+    "english": "Sheep",
+    "khmer": "ចៀម",
+    "chinese": "绵羊",
+    "file": "014_sheep.jpg"
+  },
+  {
+    "id": 15,
+    "slug": "pig",
+    "english": "Pig",
+    "khmer": "ជ្រូក",
+    "chinese": "猪",
+    "file": "015_pig.jpg"
+  },
+  {
+    "id": 16,
+    "slug": "dog",
+    "english": "Dog",
+    "khmer": "ឆ្កែ",
+    "chinese": "狗",
+    "file": "016_dog.jpg"
+  },
+  {
+    "id": 17,
+    "slug": "cat",
+    "english": "Cat",
+    "khmer": "ឆ្មា",
+    "chinese": "猫",
+    "file": "017_cat.jpg"
+  },
+  {
+    "id": 18,
+    "slug": "rabbit",
+    "english": "Rabbit",
+    "khmer": "ទន្សាយ",
+    "chinese": "兔子",
+    "file": "018_rabbit.jpg"
+  },
+  {
+    "id": 19,
+    "slug": "monkey",
+    "english": "Monkey",
+    "khmer": "ស្វា",
+    "chinese": "猴子",
+    "file": "019_monkey.jpg"
+  },
+  {
+    "id": 20,
+    "slug": "gorilla",
+    "english": "Gorilla",
+    "khmer": "ហ្គោរីឡា",
+    "chinese": "大猩猩",
+    "file": "020_gorilla.jpg"
+  },
+  {
+    "id": 21,
+    "slug": "panda",
+    "english": "Panda",
+    "khmer": "ផេនដា",
+    "chinese": "熊猫",
+    "file": "021_panda.jpg"
+  },
+  {
+    "id": 22,
+    "slug": "bear",
+    "english": "Bear",
+    "khmer": "ខ្លាឃ្មុំ",
+    "chinese": "熊",
+    "file": "022_bear.jpg"
+  },
+  {
+    "id": 23,
+    "slug": "polar_bear",
+    "english": "Polar Bear",
+    "khmer": "ខ្លាឃ្មុំប៉ូល",
+    "chinese": "北极熊",
+    "file": "023_polar_bear.jpg"
+  },
+  {
+    "id": 24,
+    "slug": "kangaroo",
+    "english": "Kangaroo",
+    "khmer": "កង់ហ្គូរូ",
+    "chinese": "袋鼠",
+    "file": "024_kangaroo.jpg"
+  },
+  {
+    "id": 25,
+    "slug": "koala",
+    "english": "Koala",
+    "khmer": "កូអាឡា",
+    "chinese": "考拉",
+    "file": "025_koala.jpg"
+  },
+  {
+    "id": 26,
+    "slug": "deer",
+    "english": "Deer",
+    "khmer": "ក្ដាន់",
+    "chinese": "鹿",
+    "file": "026_deer.jpg"
+  },
+  {
+    "id": 27,
+    "slug": "fox",
+    "english": "Fox",
+    "khmer": "កញ្ជ្រោង",
+    "chinese": "狐狸",
+    "file": "027_fox.jpg"
+  },
+  {
+    "id": 28,
+    "slug": "wolf",
+    "english": "Wolf",
+    "khmer": "ចចក",
+    "chinese": "狼",
+    "file": "028_wolf.jpg"
+  },
+  {
+    "id": 29,
+    "slug": "raccoon",
+    "english": "Raccoon",
+    "khmer": "រ៉ាក់ខូន",
+    "chinese": "浣熊",
+    "file": "029_raccoon.jpg"
+  },
+  {
+    "id": 30,
+    "slug": "squirrel",
+    "english": "Squirrel",
+    "khmer": "កំប្រុក",
+    "chinese": "松鼠",
+    "file": "030_squirrel.jpg"
+  },
+  {
+    "id": 31,
+    "slug": "mouse",
+    "english": "Mouse",
+    "khmer": "កណ្ដុរ",
+    "chinese": "老鼠",
+    "file": "031_mouse.jpg"
+  },
+  {
+    "id": 32,
+    "slug": "bat",
+    "english": "Bat",
+    "khmer": "ប្រចៀវ",
+    "chinese": "蝙蝠",
+    "file": "032_bat.jpg"
+  },
+  {
+    "id": 33,
+    "slug": "hedgehog",
+    "english": "Hedgehog",
+    "khmer": "សត្វហេដហក",
+    "chinese": "刺猬",
+    "file": "033_hedgehog.jpg"
+  },
+  {
+    "id": 34,
+    "slug": "porcupine",
+    "english": "Porcupine",
+    "khmer": "កាំប្រមា",
+    "chinese": "豪猪",
+    "file": "034_porcupine.jpg"
+  },
+  {
+    "id": 35,
+    "slug": "skunk",
+    "english": "Skunk",
+    "khmer": "ស្កុង",
+    "chinese": "臭鼬",
+    "file": "035_skunk.jpg"
+  },
+  {
+    "id": 36,
+    "slug": "otter",
+    "english": "Otter",
+    "khmer": "ភេ",
+    "chinese": "水獭",
+    "file": "036_otter.jpg"
+  },
+  {
+    "id": 37,
+    "slug": "beaver",
+    "english": "Beaver",
+    "khmer": "ប៊ីវើ",
+    "chinese": "海狸",
+    "file": "037_beaver.jpg"
+  },
+  {
+    "id": 38,
+    "slug": "sloth",
+    "english": "Sloth",
+    "khmer": "ស្លុត",
+    "chinese": "树懒",
+    "file": "038_sloth.jpg"
+  },
+  {
+    "id": 39,
+    "slug": "armadillo",
+    "english": "Armadillo",
+    "khmer": "អាម៉ាឌីឡូ",
+    "chinese": "犰狳",
+    "file": "039_armadillo.jpg"
+  },
+  {
+    "id": 40,
+    "slug": "anteater",
+    "english": "Anteater",
+    "khmer": "សត្វស៊ីស្រមោច",
+    "chinese": "食蚁兽",
+    "file": "040_anteater.jpg"
+  },
+  {
+    "id": 41,
+    "slug": "eagle",
+    "english": "Eagle",
+    "khmer": "ឥន្ទ្រី",
+    "chinese": "鹰",
+    "file": "041_eagle.jpg"
+  },
+  {
+    "id": 42,
+    "slug": "owl",
+    "english": "Owl",
+    "khmer": "ទីទុយ",
+    "chinese": "猫头鹰",
+    "file": "042_owl.jpg"
+  },
+  {
+    "id": 43,
+    "slug": "penguin",
+    "english": "Penguin",
+    "khmer": "ផេនឃ្វីន",
+    "chinese": "企鹅",
+    "file": "043_penguin.jpg"
+  },
+  {
+    "id": 44,
+    "slug": "flamingo",
+    "english": "Flamingo",
+    "khmer": "ហ្វ្លាមីងហ្គោ",
+    "chinese": "火烈鸟",
+    "file": "044_flamingo.jpg"
+  },
+  {
+    "id": 45,
+    "slug": "peacock",
+    "english": "Peacock",
+    "khmer": "ក្ងោក",
+    "chinese": "孔雀",
+    "file": "045_peacock.jpg"
+  },
+  {
+    "id": 46,
+    "slug": "parrot",
+    "english": "Parrot",
+    "khmer": "សេក",
+    "chinese": "鹦鹉",
+    "file": "046_parrot.jpg"
+  },
+  {
+    "id": 47,
+    "slug": "duck",
+    "english": "Duck",
+    "khmer": "ទា",
+    "chinese": "鸭子",
+    "file": "047_duck.jpg"
+  },
+  {
+    "id": 48,
+    "slug": "chicken",
+    "english": "Chicken",
+    "khmer": "មាន់",
+    "chinese": "鸡",
+    "file": "048_chicken.jpg"
+  },
+  {
+    "id": 49,
+    "slug": "turkey",
+    "english": "Turkey",
+    "khmer": "មាន់បារាំង",
+    "chinese": "火鸡",
+    "file": "049_turkey.jpg"
+  },
+  {
+    "id": 50,
+    "slug": "swan",
+    "english": "Swan",
+    "khmer": "ហង្ស",
+    "chinese": "天鹅",
+    "file": "050_swan.jpg"
+  },
+  {
+    "id": 51,
+    "slug": "ostrich",
+    "english": "Ostrich",
+    "khmer": "អូទ្រីស",
+    "chinese": "鸵鸟",
+    "file": "051_ostrich.jpg"
+  },
+  {
+    "id": 52,
+    "slug": "hummingbird",
+    "english": "Hummingbird",
+    "khmer": "បក្សីហាំមីងបឺដ",
+    "chinese": "蜂鸟",
+    "file": "052_hummingbird.jpg"
+  },
+  {
+    "id": 53,
+    "slug": "woodpecker",
+    "english": "Woodpecker",
+    "khmer": "បក្សីគោះឈើ",
+    "chinese": "啄木鸟",
+    "file": "053_woodpecker.jpg"
+  },
+  {
+    "id": 54,
+    "slug": "crow",
+    "english": "Crow",
+    "khmer": "ក្អែក",
+    "chinese": "乌鸦",
+    "file": "054_crow.jpg"
+  },
+  {
+    "id": 55,
+    "slug": "pigeon",
+    "english": "Pigeon",
+    "khmer": "ព្រាប",
+    "chinese": "鸽子",
+    "file": "055_pigeon.jpg"
+  },
+  {
+    "id": 56,
+    "slug": "sparrow",
+    "english": "Sparrow",
+    "khmer": "ចាប",
+    "chinese": "麻雀",
+    "file": "056_sparrow.jpg"
+  },
+  {
+    "id": 57,
+    "slug": "stork",
+    "english": "Stork",
+    "khmer": "ត្រដក់",
+    "chinese": "鹳",
+    "file": "057_stork.jpg"
+  },
+  {
+    "id": 58,
+    "slug": "pelican",
+    "english": "Pelican",
+    "khmer": "ទុង",
+    "chinese": "鹈鹕",
+    "file": "058_pelican.jpg"
+  },
+  {
+    "id": 59,
+    "slug": "seagull",
+    "english": "Seagull",
+    "khmer": "រំពេសមុទ្រ",
+    "chinese": "海鸥",
+    "file": "059_seagull.jpg"
+  },
+  {
+    "id": 60,
+    "slug": "kiwi",
+    "english": "Kiwi",
+    "khmer": "គីវី",
+    "chinese": "几维鸟",
+    "file": "060_kiwi.jpg"
+  },
+  {
+    "id": 61,
+    "slug": "crocodile",
+    "english": "Crocodile",
+    "khmer": "ក្រពើ",
+    "chinese": "鳄鱼",
+    "file": "061_crocodile.jpg"
+  },
+  {
+    "id": 62,
+    "slug": "alligator",
+    "english": "Alligator",
+    "khmer": "ក្រពើអាមេរិក",
+    "chinese": "短吻鳄",
+    "file": "062_alligator.jpg"
+  },
+  {
+    "id": 63,
+    "slug": "snake",
+    "english": "Snake",
+    "khmer": "ពស់",
+    "chinese": "蛇",
+    "file": "063_snake.jpg"
+  },
+  {
+    "id": 64,
+    "slug": "cobra",
+    "english": "Cobra",
+    "khmer": "ពស់វែក",
+    "chinese": "眼镜蛇",
+    "file": "064_cobra.jpg"
+  },
+  {
+    "id": 65,
+    "slug": "python",
+    "english": "Python",
+    "khmer": "ពស់ថ្លាន់",
+    "chinese": "蟒蛇",
+    "file": "065_python.jpg"
+  },
+  {
+    "id": 66,
+    "slug": "chameleon",
+    "english": "Chameleon",
+    "khmer": "បង្កួយកាឡេអុង",
+    "chinese": "变色龙",
+    "file": "066_chameleon.jpg"
+  },
+  {
+    "id": 67,
+    "slug": "gecko",
+    "english": "Gecko",
+    "khmer": "ជីងចក់",
+    "chinese": "壁虎",
+    "file": "067_gecko.jpg"
+  },
+  {
+    "id": 68,
+    "slug": "iguana",
+    "english": "Iguana",
+    "khmer": "អ៊ីហ្គាណា",
+    "chinese": "鬣蜥",
+    "file": "068_iguana.jpg"
+  },
+  {
+    "id": 69,
+    "slug": "turtle",
+    "english": "Turtle",
+    "khmer": "អណ្ដើក",
+    "chinese": "乌龟",
+    "file": "069_turtle.jpg"
+  },
+  {
+    "id": 70,
+    "slug": "sea_turtle",
+    "english": "Sea Turtle",
+    "khmer": "អណ្ដើកសមុទ្រ",
+    "chinese": "海龟",
+    "file": "070_sea_turtle.jpg"
+  },
+  {
+    "id": 71,
+    "slug": "frog",
+    "english": "Frog",
+    "khmer": "កង្កែប",
+    "chinese": "青蛙",
+    "file": "071_frog.jpg"
+  },
+  {
+    "id": 72,
+    "slug": "toad",
+    "english": "Toad",
+    "khmer": "កង្កែបគគី",
+    "chinese": "蟾蜍",
+    "file": "072_toad.jpg"
+  },
+  {
+    "id": 73,
+    "slug": "salamander",
+    "english": "Salamander",
+    "khmer": "សាឡាម៉ាន់ដឺ",
+    "chinese": "蝾螈",
+    "file": "073_salamander.jpg"
+  },
+  {
+    "id": 74,
+    "slug": "shark",
+    "english": "Shark",
+    "khmer": "ត្រីឆ្លាម",
+    "chinese": "鲨鱼",
+    "file": "074_shark.jpg"
+  },
+  {
+    "id": 75,
+    "slug": "whale",
+    "english": "Whale",
+    "khmer": "ត្រីបាឡែន",
+    "chinese": "鲸鱼",
+    "file": "075_whale.jpg"
+  },
+  {
+    "id": 76,
+    "slug": "dolphin",
+    "english": "Dolphin",
+    "khmer": "ផ្សោត",
+    "chinese": "海豚",
+    "file": "076_dolphin.jpg"
+  },
+  {
+    "id": 77,
+    "slug": "octopus",
+    "english": "Octopus",
+    "khmer": "មឹកយក្ស",
+    "chinese": "章鱼",
+    "file": "077_octopus.jpg"
+  },
+  {
+    "id": 78,
+    "slug": "squid",
+    "english": "Squid",
+    "khmer": "មឹក",
+    "chinese": "鱿鱼",
+    "file": "078_squid.jpg"
+  },
+  {
+    "id": 79,
+    "slug": "jellyfish",
+    "english": "Jellyfish",
+    "khmer": "ចាហួយសមុទ្រ",
+    "chinese": "水母",
+    "file": "079_jellyfish.jpg"
+  },
+  {
+    "id": 80,
+    "slug": "starfish",
+    "english": "Starfish",
+    "khmer": "ផ្កាយសមុទ្រ",
+    "chinese": "海星",
+    "file": "080_starfish.jpg"
+  },
+  {
+    "id": 81,
+    "slug": "seahorse",
+    "english": "Seahorse",
+    "khmer": "សេះសមុទ្រ",
+    "chinese": "海马",
+    "file": "081_seahorse.jpg"
+  },
+  {
+    "id": 82,
+    "slug": "crab",
+    "english": "Crab",
+    "khmer": "ក្ដាម",
+    "chinese": "螃蟹",
+    "file": "082_crab.jpg"
+  },
+  {
+    "id": 83,
+    "slug": "lobster",
+    "english": "Lobster",
+    "khmer": "បង្កង",
+    "chinese": "龙虾",
+    "file": "083_lobster.jpg"
+  },
+  {
+    "id": 84,
+    "slug": "shrimp",
+    "english": "Shrimp",
+    "khmer": "បង្គា",
+    "chinese": "虾",
+    "file": "084_shrimp.jpg"
+  },
+  {
+    "id": 85,
+    "slug": "clownfish",
+    "english": "Clownfish",
+    "khmer": "ត្រីក្លោន",
+    "chinese": "小丑鱼",
+    "file": "085_clownfish.jpg"
+  },
+  {
+    "id": 86,
+    "slug": "goldfish",
+    "english": "Goldfish",
+    "khmer": "ត្រីមាស",
+    "chinese": "金鱼",
+    "file": "086_goldfish.jpg"
+  },
+  {
+    "id": 87,
+    "slug": "salmon",
+    "english": "Salmon",
+    "khmer": "ត្រីសាលម៉ុង",
+    "chinese": "三文鱼",
+    "file": "087_salmon.jpg"
+  },
+  {
+    "id": 88,
+    "slug": "tuna",
+    "english": "Tuna",
+    "khmer": "ត្រីធូណា",
+    "chinese": "金枪鱼",
+    "file": "088_tuna.jpg"
+  },
+  {
+    "id": 89,
+    "slug": "stingray",
+    "english": "Stingray",
+    "khmer": "ត្រីបបែល",
+    "chinese": "鳐鱼",
+    "file": "089_stingray.jpg"
+  },
+  {
+    "id": 90,
+    "slug": "butterfly",
+    "english": "Butterfly",
+    "khmer": "មេអំបៅ",
+    "chinese": "蝴蝶",
+    "file": "090_butterfly.jpg"
+  },
+  {
+    "id": 91,
+    "slug": "bee",
+    "english": "Bee",
+    "khmer": "ឃ្មុំ",
+    "chinese": "蜜蜂",
+    "file": "091_bee.jpg"
+  },
+  {
+    "id": 92,
+    "slug": "ant",
+    "english": "Ant",
+    "khmer": "ស្រមោច",
+    "chinese": "蚂蚁",
+    "file": "092_ant.jpg"
+  },
+  {
+    "id": 93,
+    "slug": "ladybug",
+    "english": "Ladybug",
+    "khmer": "ឡេឌីបាក់",
+    "chinese": "瓢虫",
+    "file": "093_ladybug.jpg"
+  },
+  {
+    "id": 94,
+    "slug": "dragonfly",
+    "english": "Dragonfly",
+    "khmer": "កន្លង់",
+    "chinese": "蜻蜓",
+    "file": "094_dragonfly.jpg"
+  },
+  {
+    "id": 95,
+    "slug": "spider",
+    "english": "Spider",
+    "khmer": "ពីងពាង",
+    "chinese": "蜘蛛",
+    "file": "095_spider.jpg"
+  },
+  {
+    "id": 96,
+    "slug": "scorpion",
+    "english": "Scorpion",
+    "khmer": "ខ្ទួយ",
+    "chinese": "蝎子",
+    "file": "096_scorpion.jpg"
+  },
+  {
+    "id": 97,
+    "slug": "snail",
+    "english": "Snail",
+    "khmer": "ខ្យង",
+    "chinese": "蜗牛",
+    "file": "097_snail.jpg"
+  },
+  {
+    "id": 98,
+    "slug": "earthworm",
+    "english": "Earthworm",
+    "khmer": "ជន្លេន",
+    "chinese": "蚯蚓",
+    "file": "098_earthworm.jpg"
+  },
+  {
+    "id": 99,
+    "slug": "grasshopper",
+    "english": "Grasshopper",
+    "khmer": "កណ្ដូប",
+    "chinese": "蚂蚱",
+    "file": "099_grasshopper.jpg"
+  },
+  {
+    "id": 100,
+    "slug": "centipede",
+    "english": "Centipede",
+    "khmer": "ក្អែប",
+    "chinese": "蜈蚣",
+    "file": "100_centipede.jpg"
+  }
+]
