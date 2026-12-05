@@ -2,10 +2,10 @@
 
 Agent skills for making narrated videos. Each top-level folder is one self-contained skill.
 
-| Skill                                 | What it makes                                                                                                                                                                                                                                          | Run it with                                                     |
-| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------- |
-| [`muse-slide/`](muse-slide/README.md) | A topic, or your own script and/or voice-over, turned into a narrated slideshow in a chosen art style. Every scene is exactly 10.000 s with 4 images and 1 voice-over, at 16:9 or 9:16. The scenes are joined into `final.mp4` after you approve them. | `/muse-slide [topic or script] [reference images] [voice-over]` |
-| [`muse-quiz/`](muse-quiz/SKILL.md)    | "Guess the animal" quiz videos (1920×1080) driven by a config file, with narration in English, Khmer and Chinese.                                                                                                                                      | `/muse-quiz`                                                    |
+| Skill                                 | What it makes |
+| ------------------------------------- | ------------- |
+| [`muse-slide/`](muse-slide/README.md) | A topic, or your own script and/or voice-over, turned into a narrated slideshow in a chosen art style. Every scene is exactly 10.000 s with 4 images and 1 voice-over, at 16:9 or 9:16. The scenes are joined into `final.mp4` after you approve them.<br>Run it with: <code>/muse-slide&nbsp;[topic&nbsp;or&nbsp;script]&nbsp;[reference&nbsp;images]&nbsp;[voice-over]</code> |
+| [`muse-quiz/`](muse-quiz/SKILL.md)    | "Guess the animal" quiz videos (1920×1080) driven by a config file, with narration in English, Khmer and Chinese.<br>Run it with: <code>/muse-quiz</code> |
 
 ## muse-slide styles
 
