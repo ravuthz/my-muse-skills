@@ -23,6 +23,15 @@ The agent instructions are in [SKILL.md](SKILL.md).
 
 Saved styles live in `references/<style>/` with a `preview.webp`, a `style.json` (style phrase and character locks) and the character sheets. Included: `flat-vector` and `pixar-disney`.
 
+<table>
+  <tr>
+    <td align="center"><img src="references/flat-vector/preview.webp" width="420" alt="Flat Vector preview"><br><b>Flat Vector</b> · <code>flat-vector</code><br><sub>flat 2D children's-book vector, pastel colours, cream background</sub></td>
+    <td align="center"><img src="references/pixar-disney/preview.webp" width="420" alt="Pixar Disney 3D preview"><br><b>Pixar Disney 3D</b> · <code>pixar-disney</code><br><sub>3D animated-film render, soft lighting, textured fabrics</sub></td>
+  </tr>
+</table>
+
+The character sheets for each style are shown in the [repo README](../README.md#muse-slide-styles).
+
 ```bash
 python3 scripts/styles.py list                              # what is saved
 python3 scripts/styles.py board --out styles_board.jpg      # one picture of all previews
