@@ -1,0 +1,26 @@
+{
+ "label": "Flat Vector",
+ "description": "flat 2D vector children's-book illustration, clean soft outlines, flat pastel colours with gentle shading, big friendly eyes, warm cream background, small doodle stars and hearts",
+ "characters": {
+  "father": {
+   "file": "father.png",
+   "lock": "adult man, short brown hair with faded sides, light stubble, warm smile; navy short-sleeve button shirt with rolled cuffs, dark grey rolled jeans, brown shoes"
+  },
+  "mother": {
+   "file": "mother.png",
+   "lock": "adult woman, very long straight brown hair with full bangs, small gold hoop earrings; purple knit sweater, blue rolled jeans, white sneakers"
+  },
+  "elder-sister": {
+   "file": "elder-sister.png",
+   "lock": "girl about 9, long straight brown hair, round pink glasses, light freckles; pink T-shirt with a white cloud, blue denim overalls with rolled cuffs, pink sneakers"
+  },
+  "khmema": {
+   "file": "khmema.png",
+   "lock": "baby girl, brown bob haircut with a small yellow flower clip, rosy cheeks; yellow onesie with white clouds and a star bib, yellow socks; usually sitting"
+  }
+ },
+ "samples": [
+  "flat-vector-2.webp"
+ ],
+ "props": []
+}

@@ -6,7 +6,7 @@ package, and don't use skills-manager-cli.
 
 | Skill | What it makes | Entry |
 |---|---|---|
-| `muse-slide/` | Script + character reference images → 10.000 s scene parts (4 images + 1 voice-over each), joined into `final.mp4` after approval | `SKILL.md`, `README.md` |
+| `muse-slide/` | Topic or user script/voice-over + a chosen style → 10.000 s scene parts (4 images + 1 voice-over each, 16:9 or 9:16), joined into `final.mp4` after approval | `SKILL.md`, `README.md`, `scripts/`, `references/` |
 | `muse-quiz/` | Config-driven "Guess the animal" quiz videos with trilingual (English / Khmer / Chinese) narration | `SKILL.md`, `scripts/build_quiz.py`, `templates/` |
 
 ## Narration rule (both skills)
@@ -24,6 +24,22 @@ package, and don't use skills-manager-cli.
   Chinese `zh-CN-XiaoxiaoNeural`; override with `--voice` or `EDGE_VOICE_<LANG>`.
 - Always tell the user which engine (and /my-voice service or edge voice) voiced each batch.
 - Don't copy /my-voice scripts or voice files into these skills.
+
+## muse-slide setup and style library
+
+- Before generating anything, muse-slide asks in one round: content source (generate from a
+  topic — default · custom script · custom script + voice-over · custom voice-over), style,
+  aspect (16:9 default · 9:16) and narration language. Choices go into the project's
+  `project.json`.
+- Styles live in `muse-slide/references/<style>/`: `preview.webp` (shown on the style board),
+  `style.json` (`label`, `description` style phrase, `characters {role: {file, lock}}`,
+  `samples`, `props`) and the image files. Every style needs a `preview.webp` and a
+  `style.json`; manage them with `muse-slide/scripts/styles.py` (`list`, `board`, `show`, `add`).
+- A custom style the user attaches is saved with `styles.py add` into the skill's real
+  folder so it is offered next time; fill its `description` and character `lock`s after
+  looking at the images.
+- Aspect-dependent values (sheet prompt, `crop_sheet.py --aspect`, zoompan upscale and output
+  size, ffprobe check) must stay in step in `muse-slide/SKILL.md` for both 16:9 and 9:16.
 
 ## Conventions
 

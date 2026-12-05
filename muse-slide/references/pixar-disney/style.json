@@ -1,0 +1,32 @@
+{
+ "label": "Pixar Disney 3D",
+ "description": "Pixar/Disney-style 3D animated film render, soft global illumination, rounded stylised proportions, large expressive eyes, rich textured fabrics, warm cream studio background",
+ "characters": {
+  "father": {
+   "file": "father.png",
+   "lock": "adult man, short brown hair with faded sides, light stubble, warm smile; navy short-sleeve button shirt with rolled cuffs, dark grey rolled jeans, brown shoes"
+  },
+  "mother": {
+   "file": "mother.png",
+   "lock": "adult woman, very long straight brown hair with full bangs, small gold hoop earrings; purple knit sweater, blue rolled jeans, white sneakers"
+  },
+  "elder-sister": {
+   "file": "elder-sister.png",
+   "lock": "girl about 9, long straight brown hair, round pink glasses, light freckles; pink T-shirt with a white cloud, blue denim overalls with rolled cuffs, pink sneakers"
+  },
+  "khema": {
+   "file": "khema.png",
+   "lock": "baby girl, brown bob haircut with a small yellow flower clip, rosy cheeks; yellow onesie with white clouds and a star bib, yellow socks; usually sitting"
+  },
+  "top": {
+   "file": "top.png",
+   "lock": "boy about 6, curly brown hair with faded sides, freckles; blue T-shirt with a green dinosaur, olive green shorts, white socks, blue sneakers"
+  }
+ },
+ "samples": [
+  "pixar-disney-2.png"
+ ],
+ "props": [
+  "toys.png"
+ ]
+}
