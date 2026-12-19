@@ -134,7 +134,7 @@ python3 $SK/scripts/narrate.py --dir voice --lang english --jobs 2     # --lang 
   which one ran. `--engine my-voice|edge` forces one; args after `--` go to my-voice's
   `tts_batch.py` (e.g. `-- --slow 0.95`). `--redo N` re-voices a revised line.
 - **/my-voice engine** (found at `$MY_VOICE_DIR`, `~/.agents/skills/my-voice` or sibling
-  `../my-voice/`): VoxCPM2 voice clone. Services rotate automatically (HF Space / appkh
+  `../my-voice/`): VoxCPM2 voice clone. Services rotate automatically (appkh VoxCPM3 / HF Space / appkh
   VoxCPM2 / appkh VoxCPM); report which served the batch (`voice/tts_log.json`).
   **Pitfall:** `gradio_client` can be missing (it vanished after VM replacements). If TTS fails with
   `ModuleNotFoundError: No module named 'gradio_client'`, reinstall first:

@@ -170,7 +170,7 @@ and "guest", unless they correct them.)
   mixed-script lines segment-by-segment in each script's own font.
 - **Loudness:** iterate fixed-gain + `alimiter=limit=0.84` until within 0.6 LU
   of -14 LUFS.
-- **TTS services:** /my-voice falls back HF Space -> appkh VoxCPM2 -> appkh
+- **TTS services:** /my-voice falls back appkh VoxCPM3 -> HF Space -> appkh VoxCPM2 -> appkh
   VoxCPM; without /my-voice, `narrate.py` uses edge-tts. Report which served each
   batch (`narration/*/tts_log.json`).
 - **edge-tts drops connections** now and then ("closed the connection before
